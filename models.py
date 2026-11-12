@@ -1,4 +1,4 @@
-"""The models the paper reports, with the hyperparameters frozen in its Appendix C."""
+"""The models the paper reports, with the hyperparameters frozen in its Online Resource (S5)."""
 import numpy as np
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer

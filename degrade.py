@@ -89,7 +89,7 @@ def degrade_doc(lines, k, r, variant="base"):
     spec = VARIANTS.get(variant, {})
     mix = {**MIX, **{key: v for key, v in spec.items() if key in ("sub", "ins", "del")}}
     for attempt in range(20):
-        rr = rng(r, attempt)
+        rr = r  # the document's own seeded stream; a failed attempt simply draws on
         if variant == "bursty":
             slots = burst_positions(len(letters), k, rr, *spec["run"])
         else:

@@ -13,7 +13,6 @@ SHINGLE, JACCARD, NUM_PERM, CV_FOLDS = 5, 0.8, 128, 5
 
 CER_GRID = [0, 1, 2, 3, 5, 7.5, 10, 12.5, 15, 17.5, 20, 25, 30, 40, 50]
 TEST_SEEDS = [1, 2, 3]
-TRAIN_SEED, VAL_SEED = 11, 21
 MIX = {"sub": 3, "ins": 1, "del": 1}
 VARIANTS = {"sub_only": {"sub": 1, "ins": 0, "del": 0}, "uniform": {"sub": 1, "ins": 1, "del": 1},
             "bursty": {"run": (2, 4)}, "uneven": {"sd": 0.5}}

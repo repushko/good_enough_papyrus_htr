@@ -1,8 +1,10 @@
-"""Driver: build the corpus, degrade it to an exact CER, run a task, score the curve."""
+"""Driver: build the corpus, degrade it to an exact CER, run a task, score the curve.
+
+Every model is trained on clean text and tested on degraded text or on real HTR output.
+"""
 import argparse
 import json
 
-import numpy as np
 import pandas as pd
 
 import analyze
@@ -10,7 +12,7 @@ import corpus
 import degrade
 import models
 import tasks
-from config import CER_GRID, OUT, TEST_SEEDS, TRAIN_SEED
+from config import CER_GRID, OUT, TEST_SEEDS
 
 
 def texts(lines_col):
@@ -35,8 +37,7 @@ def degraded(frame, c, seed, variant="base", p=0):
     return frame.drop(columns=["lines"]).merge(out[["doc_id", "lines"]], on="doc_id")
 
 
-def experiment(task, name, regime="clean", cers=(0, 10), seeds=(1,), limit=None, variant="base",
-               p=0):
+def experiment(task, name, cers=(0, 10), seeds=(1,), limit=None, variant="base", p=0):
     docs = corpus.load()
     table = tasks.TABLE[task](docs)
     if limit:
@@ -44,17 +45,16 @@ def experiment(task, name, regime="clean", cers=(0, 10), seeds=(1,), limit=None,
                            for _, g in table.groupby("split")])
     rows = []
     folds = sorted(table["fold"].dropna().unique()) if task == "T1" else [None]
-    for c in cers:
-        for seed in seeds:
-            for fold in folds:
-                if fold is None:
-                    train, test = table[table.split == "train"], table[table.split == "test"]
-                else:
-                    train, test = table[table.fold != fold], table[table.fold == fold]
-                if task == "T2":
-                    test = test[test["evaluated"]]
-                tr = degraded(train, c, TRAIN_SEED, variant) if regime == "matched" else train
-                m = fit(task, name, tr)
+    for fold in folds:
+        if fold is None:
+            train, test = table[table.split == "train"], table[table.split == "test"]
+        else:
+            train, test = table[table.fold != fold], table[table.fold == fold]
+        if task == "T2":
+            test = test[test["evaluated"]]
+        m = fit(task, name, train)        # trained once, on clean text
+        for c in cers:
+            for seed in seeds:
                 te = degraded(test, c, seed, variant, p)
                 pred = predict(name, m, te)
                 rows.append(pd.DataFrame({"c": float(c), "seed": seed, "unit": te["doc_id"],
@@ -94,10 +94,9 @@ def curve_of(task, preds):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("step", choices=["corpus", "experiment", "search", "queries"])
+    ap.add_argument("step", choices=["corpus", "experiment", "search", "queries", "validation"])
     ap.add_argument("--task", default="T3")
     ap.add_argument("--model", default="tfidf")
-    ap.add_argument("--regime", default="clean", choices=["clean", "matched"])
     ap.add_argument("--cers", type=float, nargs="*", default=CER_GRID)
     ap.add_argument("--seeds", type=int, nargs="*", default=TEST_SEEDS)
     ap.add_argument("--variant", default="base")
@@ -121,9 +120,20 @@ def main():
         print(cv.to_string(index=False))
         return
 
-    preds = experiment(a.task, a.model, a.regime, a.cers, a.seeds, a.limit, a.variant,
-                       a.lost_lines)
-    tag = f"{a.task}_{a.model}_{a.regime}"
+    if a.step == "validation":
+        import validation
+        if a.task == "T4":
+            out = validation.search_compare()
+            out.to_csv(OUT / "validation_T4.csv")
+            print(out.round(3).to_string())
+        else:
+            row = validation.compare(a.task, a.model)
+            json.dump(row, open(OUT / f"validation_{a.task}_{a.model}.json", "w"), indent=1)
+            print({k: round(v, 3) if isinstance(v, float) else v for k, v in row.items()})
+        return
+
+    preds = experiment(a.task, a.model, a.cers, a.seeds, a.limit, a.variant, a.lost_lines)
+    tag = f"{a.task}_{a.model}"
     preds.to_parquet(OUT / f"{tag}.parquet")
     cv, th = curve_of(a.task, preds)
     cv.to_csv(OUT / f"{tag}_curve.csv", index=False)

@@ -1,0 +1,460 @@
+doc_id,t1_type,t2_dating,t3_doc_lit,t4_search,outcome,left_out_because,cer_percent,edits,letters_matched,matched_lines,lines_lost_percent
+dclp/1000529,False,False,True,True,used,,16.31,100,613,54,16.9
+dclp/112372,False,False,True,True,used,,20.12,69,343,21,0.0
+dclp/113262,False,False,True,True,used,,16.95,10,59,8,0.0
+dclp/113265,False,False,True,True,used,,23.26,140,602,69,6.8
+dclp/117825,False,False,True,True,used,,10.88,36,331,18,28.0
+dclp/139803,False,False,True,True,used,,14.84,23,155,14,12.5
+dclp/140275,False,False,True,True,used,,24.16,130,538,35,25.5
+dclp/140281,False,False,True,True,used,,22.1,164,742,73,24.0
+dclp/140283,False,False,True,True,used,,20.0,14,70,13,27.8
+dclp/140292,False,False,True,True,used,,26.6,54,203,17,15.0
+dclp/171874,False,False,True,True,used,,42.99,95,221,18,55.0
+dclp/171903,False,False,True,True,left out,fewer than 50 letters matched,16.22,6,37,5,28.6
+dclp/243963,False,False,True,True,used,,41.46,165,398,30,75.2
+dclp/244105,False,False,True,True,no line matched,,,,0,0,
+dclp/59022,False,False,True,True,used,,19.86,289,1455,65,39.3
+dclp/59137,False,False,True,True,used,,7.38,9,122,8,0.0
+dclp/59170,False,False,True,True,used,,30.16,19,63,7,65.0
+dclp/59232,False,False,True,True,used,,32.78,238,726,48,44.8
+dclp/59372,False,False,True,True,used,,12.38,13,105,9,10.0
+dclp/59468,False,False,True,True,used,,32.69,85,260,19,93.4
+dclp/59499,False,False,True,True,left out,fewer than 50 letters matched,37.21,16,43,7,98.6
+dclp/59553,False,False,True,True,used,,14.81,85,574,57,25.0
+dclp/59695,False,False,True,True,used,,10.59,9,85,11,8.3
+dclp/59762,False,False,True,True,used,,10.39,167,1608,97,18.5
+dclp/59769,False,False,True,True,used,,23.4,117,500,27,3.6
+dclp/60029,False,False,True,True,used,,18.06,56,310,23,14.8
+dclp/60497,False,False,True,True,used,,21.21,21,99,9,0.0
+dclp/60525,False,False,True,True,used,,11.68,16,137,6,14.3
+dclp/60527,False,False,True,True,used,,32.16,229,712,41,28.1
+dclp/60560,False,False,True,True,used,,16.34,75,459,31,3.1
+dclp/60852,False,False,True,True,used,,22.11,42,190,16,20.0
+dclp/61367,False,False,True,True,left out,fewer than 50 letters matched,27.5,11,40,8,0.0
+dclp/61404,False,False,True,True,used,,19.27,69,358,21,4.5
+dclp/61575,False,False,True,True,left out,fewer than 50 letters matched,31.91,15,47,6,14.3
+dclp/62382,False,False,True,True,left out,CER above 50%,55.95,47,84,9,99.0
+dclp/62391,False,False,True,True,used,,49.28,34,69,7,98.7
+dclp/62414,False,False,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",37.5,3,8,1,87.5
+dclp/62425,False,False,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",20.0,4,20,2,99.1
+dclp/62435,False,False,True,True,left out,CER above 50%,52.46,32,61,6,95.1
+dclp/62476,False,False,True,True,used,,33.75,136,403,27,98.4
+dclp/62478,False,False,True,True,left out,"CER above 50%, fewer than 50 letters matched",75.0,12,16,3,99.8
+dclp/62479,False,False,True,True,used,,39.27,75,191,16,99.0
+dclp/62564,False,False,True,True,used,,30.68,467,1522,156,73.4
+dclp/62612,False,False,True,True,used,,17.3,100,578,49,70.1
+dclp/62650,False,False,True,True,used,,41.35,375,907,59,67.4
+dclp/62731,False,False,True,True,used,,30.59,368,1203,113,25.7
+dclp/62750,False,False,True,True,used,,41.21,129,313,16,51.5
+dclp/62766,False,False,True,True,used,,24.31,105,432,36,10.0
+dclp/62792,False,False,True,True,used,,20.25,115,568,44,82.5
+dclp/63178,False,False,True,True,used,,20.34,24,118,11,0.0
+dclp/63262,False,False,True,True,used,,25.58,33,129,10,0.0
+dclp/63322,False,False,True,True,used,,29.46,38,129,20,65.5
+dclp/63500,False,False,True,True,used,,20.0,42,210,12,7.7
+dclp/63503,False,False,True,True,used,,9.46,7,74,9,0.0
+dclp/63859,False,False,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",23.81,5,21,2,50.0
+dclp/64144,False,False,True,True,used,,24.27,75,309,12,36.8
+dclp/64177,False,False,True,True,used,,19.5,31,159,15,37.5
+dclp/64677,False,False,True,True,left out,CER above 50%,53.33,56,105,13,43.5
+dclp/65239,False,False,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",59.09,13,22,1,98.4
+dclp/653665,False,False,True,True,no line matched,,,,0,0,
+dclp/65755,False,False,True,True,used,,26.39,38,144,14,96.3
+dclp/65906,False,False,True,True,used,,48.89,44,90,13,61.8
+dclp/67831,False,False,True,True,used,,16.51,18,109,12,20.0
+dclp/68626,False,False,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",36.36,4,11,2,75.0
+dclp/68636,False,False,True,True,left out,fewer than 50 letters matched,26.67,12,45,8,11.1
+dclp/68952,False,False,True,True,used,,20.0,14,70,7,12.5
+dclp/68956,False,False,True,True,left out,fewer than 50 letters matched,22.5,9,40,11,35.3
+dclp/68966,False,False,True,True,left out,fewer than 50 letters matched,12.0,3,25,5,0.0
+dclp/68968,False,False,True,True,no line matched,,,,0,0,
+dclp/702428,False,False,True,True,used,,13.11,24,183,19,0.0
+dclp/92146,False,False,True,True,used,,13.48,19,141,16,15.8
+dclp/92148,False,False,True,True,used,,15.79,9,57,11,8.3
+dclp/92238,False,False,True,True,used,,14.86,22,148,8,0.0
+dclp/976540,False,False,True,True,used,,22.02,24,109,5,0.0
+dclp/998498,False,False,True,True,no line matched,,,,0,0,
+ddbdp/basp.50.74,True,False,False,False,left out,fewer than 3 matched lines,37.31,25,67,2,75.0
+ddbdp/basp.50.89,True,False,True,True,used,,47.05,303,644,10,83.1
+ddbdp/basp.57.329_1,True,True,True,True,used,,38.27,75,196,4,0.0
+ddbdp/bgu.18.1.2752,False,True,True,True,used,,23.04,47,204,15,0.0
+ddbdp/bgu.3.867,True,True,True,True,used,,41.54,27,65,6,0.0
+ddbdp/bgu.4.1054,True,False,True,True,used,,47.2,194,411,11,38.9
+ddbdp/bgu.4.1101,True,True,True,True,left out,CER above 50%,54.81,57,104,3,87.5
+ddbdp/bgu.4.1126,True,False,False,False,used,,47.73,126,264,7,80.6
+ddbdp/bgu.4.1147,True,False,False,False,used,,46.97,225,479,17,48.5
+ddbdp/bgu.4.1150,True,False,False,False,left out,fewer than 3 matched lines,48.39,30,62,2,91.3
+ddbdp/bgu.4.1152,True,False,False,False,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",56.0,14,25,1,96.2
+ddbdp/bgu.4.1156,True,True,True,True,used,,46.4,103,222,6,82.9
+ddbdp/c.pap.gr.1.13,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",56.1,23,41,1,96.7
+ddbdp/c.pap.gr.2.1.63,True,True,True,True,used,,13.86,51,368,24,14.3
+ddbdp/cpr.17A.12rpdupl,False,True,True,True,used,,30.41,125,411,14,12.5
+ddbdp/o.berl.63,False,True,True,True,used,,23.36,25,107,5,37.5
+ddbdp/o.berl.94,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",36.36,8,22,2,0.0
+ddbdp/o.mich.2.713,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",37.5,9,24,2,0.0
+ddbdp/o.nyu.16,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",50.0,11,22,1,66.7
+ddbdp/o.nyu.24,False,True,True,True,left out,fewer than 50 letters matched,38.3,18,47,3,40.0
+ddbdp/o.nyu.33,False,True,True,True,no line matched,,,,0,0,
+ddbdp/o.nyu.39,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",55.56,10,18,1,66.7
+ddbdp/o.theb.taxes.2.48,False,True,True,True,left out,fewer than 50 letters matched,39.13,18,46,4,0.0
+ddbdp/o.vleem.29,False,True,True,True,used,,49.02,25,51,4,0.0
+ddbdp/o.wilck.1249,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",5.26,1,19,2,75.0
+ddbdp/o.wilck.1283,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",60.71,17,28,2,77.8
+ddbdp/o.wilck.142,False,True,True,True,used,,37.88,25,66,3,50.0
+ddbdp/o.wilck.321,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",29.03,9,31,2,33.3
+ddbdp/o.wilck.416,False,True,True,True,used,,32.11,35,109,4,0.0
+ddbdp/o.wilck.440,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",52.0,13,25,1,66.7
+ddbdp/o.wilck.574,False,True,True,True,used,,22.22,12,54,3,50.0
+ddbdp/o.wilck.690,False,True,True,True,used,,42.86,27,63,3,40.0
+ddbdp/o.wilck.770,False,True,True,True,no line matched,,,,0,0,
+ddbdp/o.wilck.821,False,True,True,True,left out,fewer than 50 letters matched,25.0,10,40,3,50.0
+ddbdp/o.wilck.84,False,True,True,True,used,,38.46,30,78,7,30.0
+ddbdp/o.wilck.944,False,True,True,True,used,,40.0,30,75,3,25.0
+ddbdp/p.bal.2.181,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",34.04,16,47,2,33.3
+ddbdp/p.bastianini.22,False,True,True,True,used,,18.5,47,254,13,13.3
+ddbdp/p.batav.6,True,False,False,False,used,,10.52,138,1312,32,8.6
+ddbdp/p.berl.frisk.5,False,True,True,True,used,,27.64,183,662,10,41.2
+ddbdp/p.berl.leihg.1.16e,False,True,True,True,used,,17.19,38,221,12,25.0
+ddbdp/p.berl.leihg.1.21,True,False,False,False,used,,17.36,100,576,20,0.0
+ddbdp/p.berl.leihg.1.24,True,False,False,False,used,,8.96,24,268,10,0.0
+ddbdp/p.berl.leihg.1.7,True,False,False,False,used,,21.9,281,1283,62,0.0
+ddbdp/p.berl.leihg.2.29,True,False,False,False,used,,36.95,555,1502,64,4.5
+ddbdp/p.berl.leihg.2.42A,False,True,True,True,used,,16.94,94,555,19,5.0
+ddbdp/p.berl.sarisch.13,False,True,True,True,used,,31.3,36,115,9,30.8
+ddbdp/p.berl.sarisch.18,False,True,True,True,no line matched,,,,0,0,
+ddbdp/p.berl.zill.12,True,False,False,False,used,,15.38,88,572,22,4.3
+ddbdp/p.berl.zill.9,True,False,False,False,used,,8.44,32,379,18,0.0
+ddbdp/p.bingen.132,True,False,False,False,used,,28.31,152,537,25,10.7
+ddbdp/p.cair.goodsp.12,True,False,False,False,used,,21.53,222,1031,48,30.4
+ddbdp/p.cair.isid.110,True,False,False,False,used,,13.73,21,153,10,0.0
+ddbdp/p.cair.isid.18,True,True,True,True,used,,26.05,118,453,29,12.1
+ddbdp/p.cair.isid.21,True,False,False,False,used,,7.98,15,188,11,0.0
+ddbdp/p.cair.isid.28,False,True,True,True,used,,27.07,72,266,26,29.7
+ddbdp/p.cair.isid.61,False,True,True,True,used,,16.7,196,1174,40,4.8
+ddbdp/p.cair.isid.66,True,True,True,True,left out,CER above 50%,68.61,247,360,11,57.7
+ddbdp/p.cair.isid.75,True,True,True,True,used,,20.63,189,916,22,4.3
+ddbdp/p.cair.isid.82,True,False,False,False,used,,18.59,111,597,19,13.6
+ddbdp/p.cair.isid.84,True,False,False,False,used,,25.31,62,245,10,9.1
+ddbdp/p.cair.isid.92,True,True,True,True,used,,8.24,50,607,18,0.0
+ddbdp/p.cair.isid.99,True,False,False,False,used,,21.28,176,827,27,0.0
+ddbdp/p.cair.masp.1.67001,True,False,False,False,used,,19.58,333,1701,29,42.0
+ddbdp/p.cair.masp.1.67002,True,True,True,True,used,,41.0,1615,3939,38,47.9
+ddbdp/p.cair.masp.1.67006r,True,False,False,False,left out,CER above 50%,56.0,126,225,3,62.5
+ddbdp/p.cair.masp.1.67021,True,False,False,False,used,,49.41,506,1024,30,37.5
+ddbdp/p.cair.masp.1.67032,True,False,False,False,used,,28.08,786,2799,71,39.3
+ddbdp/p.cair.masp.1.67059,False,True,True,True,used,,39.41,80,203,19,38.7
+ddbdp/p.cair.masp.1.67060,True,False,False,False,used,,25.32,100,395,7,12.5
+ddbdp/p.cair.masp.1.67061,True,False,False,False,used,,23.55,65,276,6,0.0
+ddbdp/p.cair.masp.1.67066,True,False,False,False,used,,23.42,100,427,8,0.0
+ddbdp/p.cair.masp.1.67070,True,False,False,False,used,,17.53,51,291,5,16.7
+ddbdp/p.cair.masp.1.67123,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines",50.72,35,69,2,60.0
+ddbdp/p.cair.masp.2.67128,True,False,False,False,used,,31.49,307,975,40,7.0
+ddbdp/p.cair.masp.2.67142,True,False,False,False,used,,49.71,169,340,21,34.4
+ddbdp/p.cair.masp.2.67149,True,False,False,False,left out,"fewer than 3 matched lines, fewer than 50 letters matched",40.0,6,15,2,66.7
+ddbdp/p.cair.masp.2.67154r,True,False,False,False,used,,21.7,326,1502,35,28.6
+ddbdp/p.cair.masp.2.67159trpl,True,False,False,False,used,,27.72,443,1598,33,32.7
+ddbdp/p.cair.masp.2.67210,False,True,True,True,used,,39.77,68,171,9,35.7
+ddbdp/p.cair.masp.2.67245,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",15.38,4,26,1,0.0
+ddbdp/p.cair.masp.2.67266,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",54.55,6,11,1,50.0
+ddbdp/p.cair.masp.3.67322,True,False,False,False,used,,23.71,87,367,8,38.5
+ddbdp/p.cair.masp.3.67334,False,True,True,True,used,,48.89,44,90,3,57.1
+ddbdp/p.cair.zen.1.59028,True,True,True,True,used,,19.4,77,397,8,33.3
+ddbdp/p.cair.zen.1.59031,True,False,False,False,used,,13.77,50,363,16,23.8
+ddbdp/p.cair.zen.1.59042,True,False,False,False,used,,8.87,25,282,9,10.0
+ddbdp/p.cair.zen.1.59045,True,False,True,True,used,,10.07,28,278,9,10.0
+ddbdp/p.cair.zen.1.59106,True,False,False,False,used,,9.54,23,241,8,20.0
+ddbdp/p.cair.zen.1.59118,True,True,True,True,used,,14.88,32,215,15,6.2
+ddbdp/p.cair.zen.2.59154,True,False,False,False,used,,19.09,42,220,9,25.0
+ddbdp/p.cair.zen.2.59161,False,True,True,True,used,,8.46,34,402,10,0.0
+ddbdp/p.cair.zen.2.59180,True,False,False,False,used,,1.47,2,136,6,25.0
+ddbdp/p.cair.zen.2.59202,True,True,True,True,used,,22.29,72,323,11,26.7
+ddbdp/p.cair.zen.2.59261,True,False,False,False,used,,14.42,30,208,16,15.8
+ddbdp/p.cair.zen.2.59266,True,False,False,False,used,,16.13,30,186,13,0.0
+ddbdp/p.cair.zen.3.59301,True,False,False,False,used,,4.09,11,269,7,0.0
+ddbdp/p.cair.zen.3.59307,True,False,False,False,used,,7.69,19,247,25,3.8
+ddbdp/p.cair.zen.3.59316,False,True,True,True,used,,34.42,74,215,6,25.0
+ddbdp/p.cair.zen.3.59320,True,False,False,False,used,,18.75,30,160,12,20.0
+ddbdp/p.cair.zen.3.59321,True,False,False,False,left out,fewer than 50 letters matched,12.12,4,33,3,25.0
+ddbdp/p.cair.zen.3.59377,True,True,True,True,used,,3.84,15,391,11,0.0
+ddbdp/p.cair.zen.3.59428,True,False,False,False,used,,1.16,4,345,21,0.0
+ddbdp/p.cair.zen.3.59439,True,True,True,True,used,,3.05,6,197,6,14.3
+ddbdp/p.cair.zen.3.59458,False,True,True,True,left out,fewer than 3 matched lines,25.61,21,82,2,33.3
+ddbdp/p.cair.zen.3.59464,True,False,False,False,used,,14.71,49,333,25,7.4
+ddbdp/p.cair.zen.3.59477,True,False,False,False,used,,16.78,71,423,18,0.0
+ddbdp/p.cair.zen.3.59492,True,False,False,False,used,,7.62,31,407,16,5.9
+ddbdp/p.cair.zen.3.59494,True,True,True,True,used,,9.61,44,458,19,5.0
+ddbdp/p.cair.zen.3.59500,True,True,True,True,used,,4.93,20,406,8,0.0
+ddbdp/p.cair.zen.3.59523,False,True,True,True,left out,fewer than 50 letters matched,27.5,11,40,3,40.0
+ddbdp/p.cair.zen.4.59619,False,True,True,True,used,,13.29,23,173,8,11.1
+ddbdp/p.cair.zen.4.59653,False,True,True,True,used,,2.04,2,98,11,0.0
+ddbdp/p.cair.zen.4.59655,False,True,True,True,used,,13.16,10,76,7,0.0
+ddbdp/p.cair.zen.4.59673,False,True,True,True,used,,26.58,21,79,6,0.0
+ddbdp/p.cair.zen.4.59694,True,False,False,False,left out,fewer than 50 letters matched,2.04,1,49,7,0.0
+ddbdp/p.cair.zen.4.59732,True,False,False,False,used,,20.0,27,135,8,0.0
+ddbdp/p.cair.zen.4.59733,True,False,False,False,used,,26.09,24,92,11,15.4
+ddbdp/p.cair.zen.4.59734,True,False,False,False,used,,15.93,18,113,5,0.0
+ddbdp/p.cair.zen.4.59742,True,True,True,True,used,,17.05,75,440,31,11.4
+ddbdp/p.cair.zen.4.59790,True,False,False,False,used,,14.52,63,434,24,4.0
+ddbdp/p.col.7.155,False,True,True,True,used,,32.26,230,713,17,26.1
+ddbdp/p.coles.14,True,True,True,True,used,,29.37,74,252,13,35.0
+ddbdp/p.coles.18,False,True,True,True,used,,31.37,16,51,4,77.8
+ddbdp/p.corn.1,False,True,True,True,used,,11.51,408,3544,198,14.7
+ddbdp/p.corn.10,True,False,False,False,used,,13.32,87,653,31,11.4
+ddbdp/p.corn.18dupl,True,False,False,False,used,,22.82,207,907,27,12.9
+ddbdp/p.corn.32,True,False,False,False,used,,28.57,28,98,17,5.6
+ddbdp/p.corn.33,False,True,True,True,no line matched,,,,0,0,
+ddbdp/p.corn.35v,False,True,True,True,used,,39.39,39,99,9,18.2
+ddbdp/p.corn.9,True,False,False,False,used,,15.65,69,441,22,4.3
+ddbdp/p.customs.259,True,False,False,False,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",57.89,11,19,1,87.5
+ddbdp/p.customs.462,True,True,True,True,used,,30.49,25,82,6,14.3
+ddbdp/p.customs.463,True,False,False,False,used,,26.67,32,120,8,11.1
+ddbdp/p.eleph.10,True,False,False,False,used,,15.79,60,380,7,30.0
+ddbdp/p.eleph.12,True,False,False,False,used,,2.65,5,189,5,16.7
+ddbdp/p.enteux.27,True,True,True,True,used,,19.79,133,672,13,45.8
+ddbdp/p.enteux.44,True,False,False,False,used,,46.84,230,491,12,14.3
+ddbdp/p.fam.tebt.21,True,False,False,False,used,,8.23,204,2478,38,0.0
+ddbdp/p.fay.100,True,True,True,True,used,,30.26,240,793,27,6.9
+ddbdp/p.fay.345,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",56.82,25,44,2,0.0
+ddbdp/p.fay.74,True,True,True,True,used,,9.09,8,88,5,0.0
+ddbdp/p.fay.96,True,True,True,True,used,,29.56,167,565,20,0.0
+ddbdp/p.fay.98,True,False,False,False,used,,27.6,239,866,28,6.7
+ddbdp/p.flor.2.131,False,True,True,True,used,,7.91,20,253,13,23.5
+ddbdp/p.flor.2.179,False,True,True,True,used,,4.55,4,88,6,14.3
+ddbdp/p.flor.2.204,False,True,True,True,used,,24.16,36,149,8,11.1
+ddbdp/p.flor.2.217,False,True,True,True,left out,"CER above 50%, fewer than 50 letters matched",52.08,25,48,5,28.6
+ddbdp/p.flor.2.227,False,True,True,True,used,,7.77,15,193,14,6.7
+ddbdp/p.flor.2.236,False,True,True,True,used,,15.34,27,176,11,8.3
+ddbdp/p.flor.2.238,False,True,True,True,used,,4.35,11,253,15,0.0
+ddbdp/p.flor.3.286,False,True,True,True,used,,35.87,118,329,25,28.6
+ddbdp/p.flor.3.303,True,False,False,False,used,,29.11,154,529,10,23.1
+ddbdp/p.fouad.1.29,True,False,False,False,used,,15.85,90,568,17,5.6
+ddbdp/p.fouad.1.34,False,True,True,True,used,,24.11,68,282,14,0.0
+ddbdp/p.fouad.1.61,True,False,False,False,used,,25.0,33,132,6,25.0
+ddbdp/p.fouad.1.76,True,True,True,True,used,,6.1,5,82,6,0.0
+ddbdp/p.fouad.1.81,False,True,True,True,used,,43.61,58,133,15,31.8
+ddbdp/p.fouad.1.89,True,False,False,False,used,,12.79,71,555,13,0.0
+ddbdp/p.grenf.2.53b,False,True,True,True,used,,13.33,24,180,8,0.0
+ddbdp/p.koeln.10.412,False,True,True,True,used,,34.33,1201,3498,263,20.3
+ddbdp/p.koeln.17.671,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",50.0,3,6,1,85.7
+ddbdp/p.koeln.2.92,True,False,False,False,used,,36.36,28,77,9,0.0
+ddbdp/p.koeln.3.158,True,False,False,False,used,,30.96,196,633,31,8.8
+ddbdp/p.koeln.6.281,True,False,False,False,used,,37.0,165,446,11,38.9
+ddbdp/p.kron.48dupl,True,False,False,False,used,,23.83,352,1477,41,10.9
+ddbdp/p.lille.1.8,True,True,True,True,used,,18.24,58,318,16,0.0
+ddbdp/p.lond.5.1688,False,True,True,True,used,,34.13,71,208,9,10.0
+ddbdp/p.lond.5.1697,False,True,True,True,used,,38.82,92,237,12,14.3
+ddbdp/p.lond.5.1714,False,True,True,True,used,,24.67,375,1520,42,19.2
+ddbdp/p.louvre.2.120,True,False,False,False,used,,30.05,177,589,26,18.8
+ddbdp/p.louvre.2.122,False,True,True,True,used,,36.22,134,370,30,55.2
+ddbdp/p.louvre.2.98,False,True,True,True,used,,31.0,31,100,8,27.3
+ddbdp/p.louvre.3.188,False,True,True,True,used,,17.96,44,245,18,18.2
+ddbdp/p.mert.1.36,True,False,False,False,used,,22.96,124,540,21,12.5
+ddbdp/p.mich.1.37,True,False,False,False,used,,17.68,84,475,27,22.9
+ddbdp/p.mich.15.690,True,False,False,False,left out,fewer than 3 matched lines,48.61,35,72,2,75.0
+ddbdp/p.mich.15.697,True,False,False,False,used,,39.2,49,125,6,0.0
+ddbdp/p.mich.20.808,True,False,False,False,used,,19.94,276,1384,19,9.5
+ddbdp/p.mich.21.847,False,True,True,True,used,,20.0,27,135,9,0.0
+ddbdp/p.mich.21.858r,False,True,True,True,used,,15.93,18,113,7,12.5
+ddbdp/p.mich.5.322a,True,True,True,True,left out,CER above 50%,51.59,422,818,5,89.8
+ddbdp/p.mich.mchl.15,False,True,True,True,left out,CER above 50%,61.74,71,115,5,50.0
+ddbdp/p.mich.mchl.24,True,False,False,False,used,,12.14,64,527,21,4.5
+ddbdp/p.muench.1.9,True,False,False,False,used,,9.48,482,5083,106,4.5
+ddbdp/p.nyu.2.18,True,True,True,True,used,,22.62,95,420,12,20.0
+ddbdp/p.nyu.2.32r,False,True,True,True,used,,45.6,88,193,8,46.7
+ddbdp/p.oslo.2.47,True,False,False,False,used,,9.13,44,482,20,4.8
+ddbdp/p.oslo.3.138,True,True,True,True,used,,34.31,187,545,19,9.5
+ddbdp/p.oxy.1.130,True,True,True,True,used,,16.5,163,988,20,13.0
+ddbdp/p.oxy.1.156,True,True,True,True,used,,31.35,58,185,4,33.3
+ddbdp/p.oxy.1.157,True,False,False,False,used,,16.22,42,259,5,16.7
+ddbdp/p.oxy.10.1254,True,False,False,False,used,,19.03,134,704,30,11.8
+ddbdp/p.oxy.10.1267,True,False,False,False,used,,18.87,124,657,31,3.1
+ddbdp/p.oxy.10.1322,False,True,True,True,used,,35.42,34,96,8,27.3
+ddbdp/p.oxy.12.1506,False,True,True,True,used,,35.4,40,113,4,0.0
+ddbdp/p.oxy.12.1516,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",45.45,10,22,2,66.7
+ddbdp/p.oxy.14.1694,True,False,False,False,used,,29.74,221,743,35,20.5
+ddbdp/p.oxy.16.1829,True,True,True,True,used,,21.88,154,704,15,42.3
+ddbdp/p.oxy.16.1834,True,False,False,False,used,,20.78,106,510,8,20.0
+ddbdp/p.oxy.16.1840,True,False,False,False,used,,35.04,96,274,5,44.4
+ddbdp/p.oxy.16.1860,True,False,False,False,used,,35.31,244,691,12,29.4
+ddbdp/p.oxy.16.1868,True,False,False,False,used,,27.17,116,427,9,25.0
+ddbdp/p.oxy.16.1870,False,True,True,True,used,,35.97,168,467,24,11.1
+ddbdp/p.oxy.16.1922,False,True,True,True,used,,20.0,12,60,6,0.0
+ddbdp/p.oxy.16.1935,True,False,False,False,used,,41.9,75,179,4,42.9
+ddbdp/p.oxy.16.1978,False,True,True,True,used,,27.27,87,319,8,20.0
+ddbdp/p.oxy.16.2022,True,False,False,False,left out,"CER above 50%, fewer than 3 matched lines",61.76,42,68,2,71.4
+ddbdp/p.oxy.16.2044,True,True,True,True,used,,37.66,174,462,17,10.5
+ddbdp/p.oxy.16.2053,True,False,False,False,used,,34.82,78,224,16,27.3
+ddbdp/p.oxy.16.2055,True,False,False,False,used,,44.57,119,267,17,60.5
+ddbdp/p.oxy.17.2114,False,True,True,True,used,,31.61,165,522,18,14.3
+ddbdp/p.oxy.17.2120,True,False,False,False,used,,13.82,81,586,11,8.3
+ddbdp/p.oxy.17.2129,True,False,False,False,used,,45.08,142,315,23,76.5
+ddbdp/p.oxy.19.2229,True,True,True,True,left out,fewer than 3 matched lines,20.78,16,77,2,50.0
+ddbdp/p.oxy.19.2232dupl,True,True,True,True,used,,24.29,120,494,20,0.0
+ddbdp/p.oxy.31.2572,True,False,False,False,left out,"fewer than 3 matched lines, fewer than 50 letters matched",2.33,1,43,2,0.0
+ddbdp/p.oxy.31.2577,True,False,False,False,used,,3.51,4,114,7,12.5
+ddbdp/p.oxy.31.2587,True,False,False,False,used,,22.51,77,342,15,6.2
+ddbdp/p.oxy.31.2588,True,False,False,False,used,,18.97,44,232,15,0.0
+ddbdp/p.oxy.31.2589,True,False,False,False,used,,29.05,52,179,7,12.5
+ddbdp/p.oxy.31.2603,True,False,False,False,used,,10.51,99,942,33,8.3
+ddbdp/p.oxy.33.2664,True,False,False,False,used,,6.7,42,627,15,0.0
+ddbdp/p.oxy.34.2714,True,True,True,True,used,,10.66,85,797,27,3.6
+ddbdp/p.oxy.34.2719,False,True,True,True,used,,12.9,44,341,15,0.0
+ddbdp/p.oxy.34.2721,True,True,True,True,used,,20.15,212,1052,42,4.5
+ddbdp/p.oxy.36.2769,True,False,False,False,used,,12.98,148,1140,37,7.5
+ddbdp/p.oxy.36.2789,True,False,False,False,used,,16.47,57,346,15,0.0
+ddbdp/p.oxy.36.2796,True,False,False,False,used,,16.89,25,148,8,0.0
+ddbdp/p.oxy.38.2876,True,False,False,False,used,,23.54,105,446,27,6.9
+ddbdp/p.oxy.40.2902,False,True,True,True,used,,34.58,232,671,21,0.0
+ddbdp/p.oxy.40.2919,False,True,True,True,used,,14.45,25,173,9,10.0
+ddbdp/p.oxy.40.2928,True,False,False,False,used,,32.93,55,167,16,46.7
+ddbdp/p.oxy.41.2955dupl,True,False,False,False,used,,43.84,128,292,9,50.0
+ddbdp/p.oxy.41.2965,False,True,True,True,used,,13.22,62,469,21,8.7
+ddbdp/p.oxy.41.2977,True,False,False,False,used,,19.68,220,1118,54,3.6
+ddbdp/p.oxy.41.2983,True,False,False,False,used,,11.44,98,857,34,5.6
+ddbdp/p.oxy.42.3017,True,False,True,True,used,,30.8,166,539,22,15.4
+ddbdp/p.oxy.42.3035,True,False,False,False,used,,21.34,35,164,7,0.0
+ddbdp/p.oxy.42.3038,False,True,True,True,used,,22.12,46,208,18,25.0
+ddbdp/p.oxy.42.3049dupl,True,True,True,True,used,,22.81,414,1815,49,10.9
+ddbdp/p.oxy.42.3080,False,True,True,True,used,,20.74,28,135,8,0.0
+ddbdp/p.oxy.43.3120,False,True,True,True,used,,19.17,37,193,11,26.7
+ddbdp/p.oxy.43.3130,True,False,True,True,used,,5.5,6,109,4,0.0
+ddbdp/p.oxy.43.3132,True,False,False,False,used,,26.48,183,691,33,0.0
+ddbdp/p.oxy.43.3142,False,True,True,True,used,,18.98,56,295,13,0.0
+ddbdp/p.oxy.43.3149,True,False,False,False,used,,24.19,30,124,13,13.3
+ddbdp/p.oxy.44.3163,True,False,False,False,used,,25.39,98,386,20,9.1
+ddbdp/p.oxy.44.3179,True,True,True,True,used,,24.56,42,171,5,16.7
+ddbdp/p.oxy.45.3255,True,False,False,False,used,,27.78,240,864,26,7.1
+ddbdp/p.oxy.47.3354,True,True,True,True,used,,31.64,717,2266,37,30.2
+ddbdp/p.oxy.48.3387,False,True,True,True,used,,7.75,11,142,5,0.0
+ddbdp/p.oxy.48.3393,True,True,True,True,used,,8.75,113,1292,26,0.0
+ddbdp/p.oxy.48.3397r,False,True,True,True,used,,5.33,37,694,24,0.0
+ddbdp/p.oxy.48.3413,False,True,True,True,used,,15.31,30,196,17,10.5
+ddbdp/p.oxy.48.3425,True,False,False,False,used,,2.5,2,80,8,0.0
+ddbdp/p.oxy.49.3463,True,False,False,False,used,,27.96,241,862,20,16.7
+ddbdp/p.oxy.49.3469,True,True,True,True,used,,20.45,108,528,18,14.3
+ddbdp/p.oxy.49.3471,False,True,True,True,used,,37.96,164,432,28,45.1
+ddbdp/p.oxy.49.3485,False,True,True,True,used,,18.82,182,967,35,12.5
+ddbdp/p.oxy.49.3487,True,False,False,False,used,,15.38,203,1320,40,2.4
+ddbdp/p.oxy.49.3493,True,False,False,False,used,,15.25,270,1770,32,0.0
+ddbdp/p.oxy.49.3494,True,False,False,False,used,,19.12,297,1553,36,7.7
+ddbdp/p.oxy.49.3513,True,False,False,False,used,,13.62,38,279,10,0.0
+ddbdp/p.oxy.49.3514,True,False,False,False,used,,27.98,155,554,20,4.8
+ddbdp/p.oxy.49.3515,True,False,False,False,used,,22.31,89,399,9,10.0
+ddbdp/p.oxy.49.3519,True,True,True,True,used,,18.12,54,298,14,0.0
+ddbdp/p.oxy.49.3520,True,False,False,False,used,,22.26,75,337,11,0.0
+ddbdp/p.oxy.50.3565,True,False,False,False,used,,21.4,138,645,42,0.0
+ddbdp/p.oxy.50.3571,False,True,True,True,used,,24.73,92,372,17,15.0
+ddbdp/p.oxy.50.3577,True,True,True,True,used,,11.73,40,341,8,11.1
+ddbdp/p.oxy.50.3591,True,False,False,False,used,,15.22,142,933,47,0.0
+ddbdp/p.oxy.50.3594,False,True,True,True,used,,19.13,35,183,12,7.7
+ddbdp/p.oxy.54.3728,False,True,True,True,used,,32.12,62,193,8,20.0
+ddbdp/p.oxy.54.3746col2,True,True,True,True,used,,39.42,54,137,6,76.9
+ddbdp/p.oxy.54.3754,False,True,True,True,used,,14.39,38,264,11,8.3
+ddbdp/p.oxy.55.3787,False,True,True,True,used,,37.75,188,498,31,55.1
+ddbdp/p.oxy.56.3875,True,False,False,False,left out,fewer than 3 matched lines,9.72,7,72,2,50.0
+ddbdp/p.oxy.57.3903,False,True,True,True,used,,33.05,154,466,23,11.5
+ddbdp/p.oxy.58.3921dupl,True,False,False,False,used,,17.61,192,1090,46,11.5
+ddbdp/p.oxy.58.3923,True,False,False,False,used,,3.57,4,112,6,0.0
+ddbdp/p.oxy.58.3930,True,False,False,False,used,,10.72,43,401,19,9.5
+ddbdp/p.oxy.58.3932,True,True,True,True,used,,21.25,160,753,14,6.7
+ddbdp/p.oxy.6.941,True,True,True,True,used,,23.31,114,489,9,10.0
+ddbdp/p.oxy.60.4064,True,False,False,False,used,,36.21,84,232,13,51.9
+ddbdp/p.oxy.63.4365,False,True,True,True,used,,36.56,34,93,6,0.0
+ddbdp/p.oxy.63.4394,True,False,False,False,used,,10.25,576,5618,214,15.1
+ddbdp/p.oxy.65.4485,True,False,False,False,used,,8.16,8,98,4,0.0
+ddbdp/p.oxy.65.4491,True,True,True,True,used,,23.22,157,676,29,0.0
+ddbdp/p.oxy.66.4531,True,True,True,True,used,,22.3,155,695,42,0.0
+ddbdp/p.oxy.66.4543,True,False,False,False,used,,18.39,16,87,3,0.0
+ddbdp/p.oxy.67.4585,True,False,False,False,used,,27.42,184,671,30,16.7
+ddbdp/p.oxy.68.4691,False,True,True,True,left out,fewer than 50 letters matched,10.26,4,39,3,25.0
+ddbdp/p.oxy.7.1052,True,False,True,True,used,,41.04,71,173,12,55.6
+ddbdp/p.oxy.7.1071,True,True,True,True,used,,9.27,46,496,8,27.3
+ddbdp/p.oxy.71.4832,False,True,True,True,used,,34.41,139,404,15,11.8
+ddbdp/p.oxy.71.4833,False,True,True,True,used,,28.76,67,233,9,10.0
+ddbdp/p.oxy.72.4857,True,True,True,True,used,,38.92,72,185,10,23.1
+ddbdp/p.oxy.72.4860,True,False,False,False,used,,23.8,99,416,17,5.6
+ddbdp/p.oxy.72.4878,True,True,True,True,used,,24.03,62,258,9,0.0
+ddbdp/p.oxy.74.4986,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",21.43,3,14,1,75.0
+ddbdp/p.oxy.74.5003,True,False,False,False,used,,13.64,12,88,4,0.0
+ddbdp/p.oxy.75.5061,True,True,True,True,used,,9.82,22,224,11,0.0
+ddbdp/p.oxy.75.5063,False,True,True,True,used,,10.7,41,383,20,13.0
+ddbdp/p.oxy.75.5064,True,True,True,True,used,,25.49,197,773,23,0.0
+ddbdp/p.oxy.75.5065,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",0.0,0,33,2,0.0
+ddbdp/p.oxy.77.5109,True,False,False,False,used,,19.72,255,1293,66,8.3
+ddbdp/p.oxy.78.5165,False,True,True,True,used,,30.0,33,110,4,0.0
+ddbdp/p.oxy.8.1127,True,False,False,False,used,,16.84,163,968,40,0.0
+ddbdp/p.oxy.82.5334,True,False,False,False,no line matched,,,,0,0,
+ddbdp/p.oxy.84.5471,True,False,False,False,used,,39.45,101,256,14,30.0
+ddbdp/p.oxy.84.5475,False,True,True,True,used,,38.76,69,178,9,25.0
+ddbdp/p.oxy.85.5499,False,True,True,True,used,,4.85,22,454,15,0.0
+ddbdp/p.panop.29,True,False,False,False,used,,25.68,190,740,14,33.3
+ddbdp/p.petaus.106,False,True,True,True,used,,10.94,7,64,4,0.0
+ddbdp/p.petaus.125,True,True,True,True,used,,33.97,53,156,7,12.5
+ddbdp/p.petaus.16,False,True,True,True,left out,CER above 50%,54.9,28,51,3,82.4
+ddbdp/p.petaus.44,True,False,False,False,used,,43.44,275,633,36,42.9
+ddbdp/p.petaus.60,True,True,True,True,used,,20.81,231,1110,43,4.4
+ddbdp/p.petaus.74,True,True,True,True,used,,6.25,9,144,11,0.0
+ddbdp/p.petaus.78,True,True,True,True,used,,34.62,54,156,14,22.2
+ddbdp/p.petaus.82,True,True,True,True,used,,6.54,10,153,7,0.0
+ddbdp/p.petaus.86,True,False,False,False,used,,10.45,30,287,16,0.0
+ddbdp/p.petr.kleon.109,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",0.0,0,26,2,33.3
+ddbdp/p.petr.kleon.124,True,False,False,False,used,,38.7,89,230,7,41.7
+ddbdp/p.phil.14,True,False,False,False,left out,fewer than 3 matched lines,6.0,3,50,2,93.8
+ddbdp/p.phil.9,True,True,True,True,used,,28.92,72,249,11,26.7
+ddbdp/p.polit.jud.13,False,True,True,True,used,,26.47,18,68,3,50.0
+ddbdp/p.prag.1.15dupl,True,True,True,True,used,,15.29,52,340,23,0.0
+ddbdp/p.rain.cent.80,True,True,True,True,used,,27.47,75,273,6,14.3
+ddbdp/p.sakaon.22lin16_22,False,True,True,True,left out,CER above 50%,70.42,50,71,3,57.1
+ddbdp/p.sakaon.22lin1_5,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",55.17,16,29,1,80.0
+ddbdp/p.sakaon.22lin23_33,False,True,True,True,used,,17.62,40,227,9,18.2
+ddbdp/p.sakaon.22lin34_46,False,True,True,True,left out,"CER above 50%, fewer than 50 letters matched",54.35,25,46,4,69.2
+ddbdp/p.sakaon.59,True,False,False,False,no line matched,,,,0,0,
+ddbdp/p.sakaon.60,True,False,False,False,used,,47.67,972,2039,15,21.1
+ddbdp/p.sakaon.61,True,False,False,False,used,,33.77,103,305,22,29.0
+ddbdp/p.sakaon.7,True,True,True,True,used,,43.09,131,304,8,52.9
+ddbdp/p.sakaon.79,False,True,True,True,left out,fewer than 50 letters matched,30.95,13,42,3,50.0
+ddbdp/p.sel.warga.3,True,False,False,False,left out,CER above 50%,52.24,70,134,7,69.6
+ddbdp/p.soter.12,True,False,False,False,used,,12.76,43,337,15,0.0
+ddbdp/p.soter.20,True,False,False,False,used,,31.98,79,247,9,47.1
+ddbdp/p.soter.6,False,True,True,True,used,,28.68,181,631,26,10.3
+ddbdp/p.tarich.11,True,False,False,False,left out,CER above 50%,52.33,45,86,7,81.1
+ddbdp/p.thomas.20,False,True,True,True,used,,15.18,80,527,26,18.8
+ddbdp/p.turner.21,True,True,True,True,used,,38.65,218,564,15,51.6
+ddbdp/p.vat.aphrod.18a,False,True,True,True,left out,"fewer than 3 matched lines, fewer than 50 letters matched",36.0,9,25,2,0.0
+ddbdp/p.wash.univ.1.8,True,False,False,False,used,,12.14,42,346,7,0.0
+ddbdp/p.wisc.1.10,True,False,False,False,used,,13.8,118,855,21,8.7
+ddbdp/p.wisc.1.17v,False,True,True,True,used,,21.14,26,123,18,28.0
+ddbdp/p.wisc.1.18,False,True,True,True,used,,28.32,64,226,9,10.0
+ddbdp/p.wisc.2.57,True,False,False,False,used,,15.72,25,159,12,7.7
+ddbdp/p.wisc.2.63,True,False,False,False,used,,43.54,64,147,4,0.0
+ddbdp/p.wisc.2.67,True,True,True,True,used,,14.51,46,317,5,37.5
+ddbdp/pap.agon.2,True,False,False,False,used,,21.61,129,597,20,9.1
+ddbdp/pap.choix.1,True,True,True,True,used,,20.62,20,97,8,0.0
+ddbdp/pap.choix.7,True,False,True,True,used,,12.63,110,871,18,0.0
+ddbdp/psi.com.11.12,False,True,True,True,used,,24.28,42,173,12,7.7
+ddbdp/sb.1.4899,False,True,True,True,used,,30.11,28,93,7,0.0
+ddbdp/sb.12.10923,True,True,True,True,used,,22.67,102,450,22,4.3
+ddbdp/sb.12.11010,True,False,False,False,used,,40.26,31,77,5,16.7
+ddbdp/sb.12.11078,True,False,False,False,used,,27.97,73,261,14,30.0
+ddbdp/sb.14.12078,True,False,False,False,used,,37.65,32,85,5,0.0
+ddbdp/sb.14.12089,True,False,False,False,used,,11.01,61,554,11,0.0
+ddbdp/sb.18.13876,True,True,True,True,used,,34.91,37,106,8,20.0
+ddbdp/sb.18.13911,True,False,False,False,left out,"fewer than 3 matched lines, fewer than 50 letters matched",46.51,20,43,2,66.7
+ddbdp/sb.22.15582,False,True,True,True,no line matched,,,,0,0,
+ddbdp/sb.22.15732,True,False,False,False,used,,40.41,156,386,12,25.0
+ddbdp/sb.22.15742,True,False,False,False,left out,CER above 50%,52.14,73,140,3,0.0
+ddbdp/sb.24.16132,False,True,True,True,left out,fewer than 50 letters matched,35.0,14,40,4,33.3
+ddbdp/sb.24.16270,False,True,True,True,left out,"CER above 50%, fewer than 3 matched lines, fewer than 50 letters matched",51.72,15,29,1,91.7
+ddbdp/sb.4.7438,True,False,False,False,used,,12.9,69,535,11,21.4
+ddbdp/sb.6.9364r,False,True,True,True,used,,30.77,28,91,9,10.0
+ddbdp/sb.8.9642_3,False,True,True,True,used,,22.1,227,1027,14,0.0
+ddbdp/sb.8.9683,False,True,True,True,used,,20.04,191,953,27,18.2
+ddbdp/sb.8.9768,True,True,True,True,used,,43.64,24,55,3,62.5
+ddbdp/sb.8.9826,True,False,False,False,used,,23.43,56,239,13,0.0
+ddbdp/stud.pal.3.2ed.2.218,False,True,True,True,used,,34.48,40,116,7,0.0
+ddbdp/t.mom.louvre.734,False,True,True,True,no line matched,,,,0,0,
+ddbdp/upz.1.113,False,True,True,True,used,,6.68,54,808,18,0.0
+ddbdp/upz.1.93,False,True,True,True,used,,25.38,67,264,11,35.3
+ddbdp/upz.1.94,True,False,False,False,no line matched,,,,0,0,
+ddbdp/upz.2.169,False,True,True,True,left out,CER above 50%,56.12,165,294,3,40.0
+ddbdp/zpe.205.221,False,True,True,True,used,,18.08,145,802,24,14.3
