@@ -13,6 +13,7 @@ from degrade import rng
 
 CODE = {c: i for i, c in enumerate(sorted(GREEK))}
 NALPHA = len(CODE)
+MIN_QUERY = 3      # letters in the shortest query
 STEM_ENDINGS = ("ομαι", "ευσ", "εω", "αω", "οω", "μι", "οσ", "ον", "ησ", "ασ", "ισ", "υσ",
                 "ωσ", "ων", "αι", "οι", "ω", "η", "α")
 FORMULAE = ("χαίρειν", "πολλὰ χαίρειν", "ἐρρῶσθαί σε εὔχομαι", "ἔρρωσο", "ἐρρῶσθαι", "ἔτους",
@@ -237,31 +238,42 @@ class Ranker:
     """TF-IDF cosine and BM25 over letter n-grams, with IDF fitted on clean training units.
 
     tfidf_cos uses 2-4-grams and the smoothed IDF ln((1 + n) / (1 + df)) + 1; terms unseen in
-    training get weight 0.  bm25 uses n-grams of BM25["n"] and ln((N - df + .5)/(df + .5) + 1),
-    with the length normalisation taken over the corpus being scored.
+    training get weight 0.  bm25 uses n-grams of BM25["n"] (a query shorter than that is one
+    term of its own length, so shorter n-grams are counted as well) and ln((N - df + .5)/(df + .5) + 1),
+    with the length normalisation taken over the corpus being scored. `bm25` replaces the
+    settings of config.BM25, for tuning.
     """
 
-    def __init__(self, train_units):
+    def __init__(self, train_units, bm25=None):
+        self.p = {**BM25, **(bm25 or {})}
         self.tf_counts, self.tf_vocab = counts(train_units, (2, 3, 4))
         n = self.tf_counts.shape[0]
         df = np.diff(self.tf_counts.tocsc().indptr)
         self.tf_idf = np.where(df > 0, np.log((1 + n) / (1 + df)) + 1, 0.0).astype(np.float32)
 
-        self.bm_counts, self.bm_vocab = counts(train_units, (BM25["n"],))
+        self.bm_counts, self.bm_vocab = counts(train_units, self.bm_lengths())
         df = np.diff(self.bm_counts.tocsc().indptr)
+        self.bm_full = np.array([len(g) == self.p["n"] for g in self.bm_vocab], np.float32)
         self.bm_idf = np.log((n - df + 0.5) / (df + 0.5) + 1).astype(np.float32)
 
     def index(self, units):
         """Weighted matrices of the corpus that is actually scored (the degraded one)."""
         tf, _ = counts(units, (2, 3, 4), self.tf_vocab)
-        bm, _ = counts(units, (BM25["n"],), self.bm_vocab)
-        length = np.asarray(bm.sum(1)).ravel()
+        bm, _ = counts(units, self.bm_lengths(), self.bm_vocab)
+        return l2(tf.multiply(self.tf_idf)).tocsr(), self.bm25_weights(bm)
+
+    def bm_lengths(self):
+        return tuple(range(MIN_QUERY, self.p["n"] + 1))
+
+    def bm25_weights(self, bm):
+        """Term counts of the scored corpus -> BM25 term weights, without the IDF."""
+        length = np.asarray(bm @ self.bm_full).ravel()       # n-grams of the full length only
         avg = length.mean() or 1.0
-        norm = BM25["k1"] * (1 - BM25["b"] + BM25["b"] * length / avg)
+        k1, b = self.p["k1"], self.p["b"]
+        norm = k1 * (1 - b + b * length / avg)
         coo = bm.tocoo()
-        w = coo.data * (BM25["k1"] + 1) / (coo.data + norm[coo.row])
-        return (l2(tf.multiply(self.tf_idf)).tocsr(),
-                sparse.csr_matrix((w.astype(np.float32), (coo.row, coo.col)), shape=bm.shape))
+        w = coo.data * (k1 + 1) / (coo.data + norm[coo.row])
+        return sparse.csr_matrix((w.astype(np.float32), (coo.row, coo.col)), shape=bm.shape)
 
     def scores(self, index, q, method):
         """Score every unit of an indexed corpus against one query."""
@@ -269,7 +281,7 @@ class Ranker:
             terms = [g for n in (2, 3, 4) for g in ngrams(q, n)]
             qv = l2(term_counts([terms], self.tf_vocab).multiply(self.tf_idf).tocsr())
             return np.asarray((index[0] @ qv.T).todense()).ravel()
-        qv = term_counts([query_terms(q, BM25["n"])], self.bm_vocab).multiply(self.bm_idf)
+        qv = term_counts([query_terms(q, self.p["n"])], self.bm_vocab).multiply(self.bm_idf)
         return np.asarray((index[1] @ qv.tocsr().T).todense()).ravel()
 
 
@@ -306,7 +318,7 @@ def run_methods(queries, units, clean_rel, methods=None, top=100, ranker=None):
         m_len = len(q)
         rel = clean_rel[q]
         for m in methods:
-            hits, ranked = None, []
+            hits, ranked = None, None      # None: the method does not filter / does not rank
             if m == "exact":
                 hits = set(np.flatnonzero(d == 0).tolist())
             elif m == "lev1":
@@ -340,7 +352,7 @@ def metrics(per_query):
             tp += len(hits_set & rel)
             hits += len(hits_set)
             rel_n += len(rel)
-        if ranked and rel:
+        if ranked is not None and rel:
             top20 = [u for u in ranked[:20] if u in rel]
             rec20.append(len(top20) / min(len(rel), 20))
             first = next((i for i, u in enumerate(ranked) if u in rel), None)

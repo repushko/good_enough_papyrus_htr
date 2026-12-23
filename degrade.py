@@ -95,7 +95,10 @@ def degrade_doc(lines, k, r, variant="base"):
         else:
             slots = positions(len(letters), k, rr)
         ops = ops_for(len(slots), mix, rr)
-        edits = _letters(text, letters, slots, ops, rr)
+        # in a long text some burst nearly always lines up with its own shifted letters, so
+        # after a few draws the letters around a burst are kept out of it
+        near = spec["run"][1] if variant == "bursty" and attempt >= 3 else 0
+        edits = _letters(text, letters, slots, ops, rr, near)
         out = _apply(text, edits)
         clean = "".join(c for c in text if c in IDX)
         dirty = "".join(c for c in out if c in IDX)
@@ -105,8 +108,11 @@ def degrade_doc(lines, k, r, variant="base"):
     raise RuntimeError("degradation invariant not met")
 
 
-def _letters(text, letters, slots, ops, r):
-    """(offset, op, new letter) per slot: a substitution, an insertion or a deletion."""
+def _letters(text, letters, slots, ops, r, near=0):
+    """(offset, op, new letter) per slot: a substitution, an insertion or a deletion.
+
+    A substituted letter also differs from the `near` clean letters on either side.
+    """
     edits = []
     for j, op in zip(slots, ops):
         i = letters[j]
@@ -116,7 +122,8 @@ def _letters(text, letters, slots, ops, r):
         if op == 2 and (old == prev or old == nxt):
             op = 0  # deleting a letter equal to a neighbour would not cost one step
         if op == 0:
-            pool = [c for c in ALPHA if c != old]
+            around = {text[i] for i in letters[max(j - near, 0):j + near + 1]}
+            pool = [c for c in ALPHA if c != old and c not in around]
         elif op == 1:
             pool = [c for c in ALPHA if c != prev and c != old]
         else:

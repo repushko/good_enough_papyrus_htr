@@ -1,0 +1,81 @@
+model,text,n,period_acc,century_acc,majority
+fasttext,synthetic 0%,4681,0.8938,0.6764,0.5341
+fasttext,synthetic 1%,4681,0.8927,0.6734,0.5341
+fasttext,synthetic 2%,4681,0.8893,0.663,0.5341
+fasttext,synthetic 3%,4681,0.8871,0.6603,0.5341
+fasttext,synthetic 5%,4681,0.8797,0.6471,0.5341
+fasttext,synthetic 7.5%,4681,0.8672,0.6306,0.5341
+fasttext,synthetic 10%,4681,0.8599,0.607,0.5341
+fasttext,synthetic 12.5%,4681,0.8469,0.587,0.5341
+fasttext,synthetic 15%,4681,0.8317,0.5574,0.5341
+fasttext,synthetic 17.5%,4681,0.8176,0.5322,0.5341
+fasttext,synthetic 20%,4681,0.7958,0.492,0.5341
+fasttext,synthetic 25%,4681,0.7479,0.4218,0.5341
+fasttext,synthetic 30%,4681,0.6808,0.3346,0.5341
+fasttext,synthetic 40%,4681,0.5373,0.2032,0.5341
+fasttext,synthetic 50%,4681,0.4217,0.1359,0.5341
+fasttext,"matched lines, clean",163,0.9264,0.7669,0.4479
+fasttext,"matched lines, real output",163,0.8405,0.6135,0.4479
+fasttext,"matched lines, scattered twins",163,0.7865,0.4663,0.4479
+fasttext,"whole papyrus, raw output",163,0.773,0.5583,0.4479
+fasttext,"whole papyrus, edition",163,0.9325,0.7239,0.4479
+charcnn,synthetic 0%,4681,0.8819,0.5482,0.5341
+charcnn,synthetic 1%,4681,0.8767,0.5441,0.5341
+charcnn,synthetic 2%,4681,0.8733,0.5339,0.5341
+charcnn,synthetic 3%,4681,0.868,0.5272,0.5341
+charcnn,synthetic 5%,4681,0.8605,0.5142,0.5341
+charcnn,synthetic 7.5%,4681,0.8444,0.4981,0.5341
+charcnn,synthetic 10%,4681,0.8334,0.4644,0.5341
+charcnn,synthetic 12.5%,4681,0.8177,0.441,0.5341
+charcnn,synthetic 15%,4681,0.803,0.4141,0.5341
+charcnn,synthetic 17.5%,4681,0.7801,0.3837,0.5341
+charcnn,synthetic 20%,4681,0.7606,0.3504,0.5341
+charcnn,synthetic 25%,4681,0.7117,0.3083,0.5341
+charcnn,synthetic 30%,4681,0.6684,0.2709,0.5341
+charcnn,synthetic 40%,4681,0.5722,0.2022,0.5341
+charcnn,synthetic 50%,4681,0.5072,0.1705,0.5341
+charcnn,"matched lines, clean",163,0.9018,0.6012,0.4479
+charcnn,"matched lines, real output",163,0.7791,0.4172,0.4479
+charcnn,"matched lines, scattered twins",163,0.7313,0.3423,0.4479
+charcnn,"whole papyrus, raw output",163,0.7607,0.3558,0.4479
+charcnn,"whole papyrus, edition",163,0.8957,0.6564,0.4479
+byt5,synthetic 0%,4681,0.8581,0.5069,0.5341
+byt5,synthetic 1%,4681,0.855,0.499,0.5341
+byt5,synthetic 2%,4681,0.8515,0.4957,0.5341
+byt5,synthetic 3%,4681,0.8458,0.4866,0.5341
+byt5,synthetic 5%,4681,0.8369,0.4728,0.5341
+byt5,synthetic 7.5%,4681,0.822,0.4591,0.5341
+byt5,synthetic 10%,4681,0.8042,0.4389,0.5341
+byt5,synthetic 12.5%,4681,0.79,0.4167,0.5341
+byt5,synthetic 15%,4681,0.7718,0.4008,0.5341
+byt5,synthetic 17.5%,4681,0.7521,0.381,0.5341
+byt5,synthetic 20%,4681,0.7271,0.3562,0.5341
+byt5,synthetic 25%,4681,0.6707,0.3022,0.5341
+byt5,synthetic 30%,4681,0.6225,0.2611,0.5341
+byt5,synthetic 40%,4681,0.5127,0.1845,0.5341
+byt5,synthetic 50%,4681,0.4241,0.1374,0.5341
+byt5,"matched lines, clean",163,0.8712,0.5399,0.4479
+byt5,"matched lines, real output",163,0.7546,0.4049,0.4479
+byt5,"matched lines, scattered twins",163,0.7325,0.3337,0.4479
+byt5,"whole papyrus, raw output",163,0.7301,0.3865,0.4479
+byt5,"whole papyrus, edition",163,0.8896,0.546,0.4479
+tfidf_ridge,synthetic 0%,4681,0.831,0.4136,0.5341
+tfidf_ridge,synthetic 1%,4681,0.8252,0.404,0.5341
+tfidf_ridge,synthetic 2%,4681,0.8218,0.4019,0.5341
+tfidf_ridge,synthetic 3%,4681,0.8163,0.3914,0.5341
+tfidf_ridge,synthetic 5%,4681,0.8023,0.3783,0.5341
+tfidf_ridge,synthetic 7.5%,4681,0.7827,0.3568,0.5341
+tfidf_ridge,synthetic 10%,4681,0.7644,0.339,0.5341
+tfidf_ridge,synthetic 12.5%,4681,0.7459,0.3113,0.5341
+tfidf_ridge,synthetic 15%,4681,0.7256,0.2925,0.5341
+tfidf_ridge,synthetic 17.5%,4681,0.7029,0.2822,0.5341
+tfidf_ridge,synthetic 20%,4681,0.682,0.2637,0.5341
+tfidf_ridge,synthetic 25%,4681,0.6534,0.2409,0.5341
+tfidf_ridge,synthetic 30%,4681,0.6192,0.2267,0.5341
+tfidf_ridge,synthetic 40%,4681,0.5586,0.1903,0.5341
+tfidf_ridge,synthetic 50%,4681,0.4995,0.1727,0.5341
+tfidf_ridge,"matched lines, clean",163,0.8712,0.4172,0.4479
+tfidf_ridge,"matched lines, real output",163,0.7362,0.3436,0.4479
+tfidf_ridge,"matched lines, scattered twins",163,0.6528,0.2405,0.4479
+tfidf_ridge,"whole papyrus, raw output",163,0.681,0.3497,0.4479
+tfidf_ridge,"whole papyrus, edition",163,0.8773,0.4847,0.4479

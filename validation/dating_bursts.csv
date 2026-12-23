@@ -1,0 +1,5 @@
+model,variant,metric,m0,m0_lo,m0_hi,n_units,c95,c90
+fasttext,base,mae,55.4073,52.499,58.4994,4681,1.0,3.0
+tfidf_ridge,base,mae,83.4863,81.2931,85.5449,4681,2.0,3.0
+fasttext,bursty,mae,55.4073,52.5381,58.4014,4681,1.0,3.0
+tfidf_ridge,bursty,mae,83.4863,81.0139,85.6314,4681,3.0,5.0

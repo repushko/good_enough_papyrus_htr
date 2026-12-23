@@ -46,6 +46,23 @@ def score(task, y, pred, w=None):
     return mae(y, pred, w) if task == "T2" else macro_f1(y, pred, w)
 
 
+def century(year):
+    """1..100 is century 1, -100..0 is century -1; there is no century 0."""
+    y = np.asarray(year, float)
+    return np.where(y > 0, np.ceil(y / 100), -np.ceil(np.maximum(-y, 1e-9) / 100))
+
+
+def period(year):
+    """0 Ptolemaic (to 30 BCE), 1 Roman (to 284 CE), 2 Byzantine and later."""
+    return np.digitize(np.asarray(year, float), [-30, 284])
+
+
+def date_accuracy(y, pred):
+    """Share of documents dated to the right century and to the right period."""
+    return {"century": float(np.mean(century(y) == century(pred))),
+            "period": float(np.mean(period(y) == period(pred)))}
+
+
 def baseline(task, train_y, test_y):
     if task == "T2":
         return mae(test_y, np.full(len(test_y), np.median(train_y)))
